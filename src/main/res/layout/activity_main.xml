@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="385dp"
+        android:layout_height="715dp"
+        android:layout_marginStart="17dp"
+        android:layout_marginEnd="17dp"
+        android:layout_marginBottom="15dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#efede3"
+            android:gravity="center"
+            android:text="Exercícios"
+            android:fontFamily="@font/alexandria"
+            android:textAllCaps="false"
+            android:textColor="#302f2c"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnExercicio1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/alexandria"
+            android:onClick="exercicio1"
+            android:text="Exercício 1"
+            android:textColor="#302f2c"
+            android:textStyle="italic"
+            app:backgroundTint="#efede3" />
+
+        <Button
+            android:id="@+id/btnExercicio2"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/alexandria"
+            android:layout_height="wrap_content"
+            android:text="Exercício 2"
+            android:textColor="#302f2c"
+            android:textColorLink="#efede3"
+            android:textStyle="italic"
+            app:backgroundTint="#efede3" />
+
+        <Button
+            android:id="@+id/btnExercicio3"
+            android:layout_width="match_parent"
+            android:fontFamily="@font/alexandria"
+            android:layout_height="wrap_content"
+            android:text="Exercício 3"
+            android:textColor="#302f2c"
+            android:textStyle="italic"
+            app:backgroundTint="#efede3" />
+
+        <Button
+            android:id="@+id/btnExercicio4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/alexandria"
+            android:text="Exercício 4"
+            android:textColor="#302f2c"
+            android:textStyle="italic"
+            app:backgroundTint="#efede3" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
